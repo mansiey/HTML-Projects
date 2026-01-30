@@ -16,7 +16,7 @@ No CSS or JavaScript has been used, as per the instructions.
 2. Open `resumePage.html` in any web browser
 
 ## Output
-A screenshot of the rendered resume page is included in the repository for reference.
+Below is a screenshot of the rendered resume page:
 <img width="876" height="847" alt="Screenshot 2026-01-30 200306" src="https://github.com/user-attachments/assets/f533a7f8-53b1-4916-b768-b302de54233c" />
 
 
